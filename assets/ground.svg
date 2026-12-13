@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" role="img" aria-label="The ground the building stands on"><style>
+.s{fill:none;stroke:#1d2731;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.w{stroke-width:3.6}.t{stroke-width:1.2;stroke:#5b6773}
+.b{stroke:#4287be}.r{stroke:#b42318}.d{stroke-dasharray:9 9}.f{fill:#f6f8f8}.k{fill:#1d2731}.bw{fill:#dbe8f1}
+text{fill:#1d2731;font-family:B,"Segoe UI",Arial,sans-serif}.n{font-family:C,"Arial Narrow",Arial,sans-serif;font-weight:600}.h{font-family:H,"Segoe Print",cursive;fill:#46525e}
+.bob{animation:bob 3.2s ease-in-out infinite}.sway{animation:sway 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-9px)}}@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@media(prefers-reduced-motion:reduce){.bob,.sway{animation:none}}</style><defs><pattern id="g" width="24" height="24" y="-1244" patternUnits="userSpaceOnUse"><path d="M24 .5H.5V24" fill="none" stroke="#4287be" stroke-opacity="0.1"/></pattern><pattern id="G" width="120" height="120" y="-1244" patternUnits="userSpaceOnUse"><path d="M120 .5H.5V120" fill="none" stroke="#4287be" stroke-opacity="0.14"/></pattern></defs><path fill="#f6f8f8" d="M0 0H900V44H0z"/><path fill="url(#g)" d="M0 0H900V44H0z"/><path fill="url(#G)" d="M0 0H900V44H0z"/><g transform="translate(-200 6) scale(0.82)"><path class="s w" d="M0 6C900 4 1700 8 2600 6S4400 5 5200 6S7200 7 8000 6"/><path class="s t" d="M0 14C1100 15 2100 13 3200 14S5400 15 8000 14"/></g></svg>
